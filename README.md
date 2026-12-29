@@ -1,4 +1,4 @@
-# Code-Mixing Index (CMI) Calculator + Dataset Curator
+# Code-Mixing Index (CMI) Calculator 
 
 A research-oriented toolkit for measuring code-mixing and curating Hindi-English code-switched language datasets.
 
