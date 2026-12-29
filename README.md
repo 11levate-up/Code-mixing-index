@@ -14,18 +14,30 @@ and label Hindi-English code-switched samples for downstream research use.
 ## Features
 - CMI score calculation for input text
 - Dataset curation utilities for code-switched samples
-- (aur jo bhi features banaoge, yahan add karte jaana)
+- Live interactive website (GitHub Pages) with word-level Hindi/English highlighting
+- Dictionary-based (v1) and IndicLID model-based (v2) language tagging
 
 ## How to Run
 ```bash
-git clone https://github.com/yourusername/Code-mixing-index.git
+git clone https://github.com/11levate-up/Code-mixing-index.git
 cd Code-mixing-index
-pip install -r requirements.txt
-python src/main.py
+python src/cmi_calculator.py "I love this film yaar"
 ```
+
+Or just open the live website (GitHub Pages) and type your text.
 
 ## Results
 ## Results
+
+Dictionary-based (v1), run with `python src/cmi_calculator.py`:
+
+| Input | Hindi | English | Total | CMI |
+|---|---|---|---|---|
+| I love this film yaar | 1 | 4 | 5 | 20.0 |
+| hi BROH KESA HAI TU SALE MUJHE MILNE NAHI AYA TUUU BHAI BAHAN KE BEECH I AM BROH OF YOURS | 12 | 8 | 20 | 40.0 |
+| I finished the entire report today. | 0 | 0 | 6 | 0.0 |
+
+Same results appear on the live website (checked manually).
 
 ### Example
 Input: "hi BROH KESA HAI TU SALE MUJHE MILNE NAHI AYA TUUU BHAI BAHAN KE BEECH I AM BROH OF YOURS"
@@ -62,8 +74,6 @@ language identification model — instead of a fixed dictionary. This
 generalizes to unseen words, unlike a static word list.
 
 ## Known Limitations
-IndicLID is trained across 22 Indian languages, so isolated short Hindi 
-words sometimes get misclassified as closely related languages (e.g. 
-Maithili), since single words give limited context. This project 
-constrains predictions to its Hindi-English bilingual scope: any 
-non-English prediction is treated as Hindi.
+- **Dictionary (v1):** words outside the fixed list are tagged English (e.g. `bohot`, `zyada`, `hoga`, `BROH`). It cannot generalize beyond its word list.
+- **IndicLID (v2):** on isolated, context-free words the model can confuse Romanized Hindi with closely related languages (e.g. Maithili) and short English words with others (e.g. Telugu). Our wrapper treats any non-English prediction as Hindi, which is a simplification for the Hindi-English scope.
+- **Scale:** with two languages the CMI formula gives a maximum of 50, while the website gauge shows 0-100.
