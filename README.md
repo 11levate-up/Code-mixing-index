@@ -27,7 +27,6 @@ python src/cmi_calculator.py "I love this film yaar"
 Or just open the live website (GitHub Pages) and type your text.
 
 ## Results
-## Results
 
 Dictionary-based (v1), run with `python src/cmi_calculator.py`:
 
