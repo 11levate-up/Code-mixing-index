@@ -47,7 +47,7 @@ Hindi words: 12 | English words: 5
 
 ### Dictionary-based approach (v1)
 - Works well for common, pre-listed words (hai, tu, mujhe, bhai, bahan)
-- Fails on unseen/slang words (e.g. "BROH", "DAALE" misclassified as English)
+- Fails on unseen/slang words (e.g. "BROH", "SALE" misclassified as English)
 - Cannot generalize beyond its fixed word list
 
 ### Model-based approach (v2 — IndicLID)
