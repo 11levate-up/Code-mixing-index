@@ -34,9 +34,7 @@ Dictionary-based (v1), run with `python src/cmi_calculator.py`:
 |---|---|---|---|---|
 | I love this film yaar | 1 | 4 | 5 | 20.0 |
 | hi BROH KESA HAI TU SALE MUJHE MILNE NAHI AYA TUUU BHAI BAHAN KE BEECH I AM BROH OF YOURS | 12 | 8 | 20 | 40.0 |
-| I finished the entire report today. | 0 | 0 | 6 | 0.0 |
-
-Same results appear on the live website (checked manually).
+| I finished the entire report today. | 0 | 6 | 6 | 0.0 |
 
 ### Example
 Input: "hi BROH KESA HAI TU SALE MUJHE MILNE NAHI AYA TUUU BHAI BAHAN KE BEECH I AM BROH OF YOURS"
