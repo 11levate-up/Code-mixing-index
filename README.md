@@ -58,7 +58,7 @@ Tested on isolated words:
 | mujhe | Hindi  | Hindi  |
 | kaisa | Hindi  | Hindi  |
 | hello | English  | English  |
-| BROH | English ❌ (not real Hindi anyway) | Hindi (edge case) |
+| BROH | English (not real Hindi anyway) | Hindi (edge case) |
 
 IndicLID generalizes to unseen words without needing a manually maintained 
 list, at the cost of occasional confusion with closely related languages 
